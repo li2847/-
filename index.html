@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>剪纸首页</title>
+    <style>
+        body {
+            font-family: SimSun !important;
+            display: flex;
+            flex-direction: column;
+            /* 使用 column 方向 */
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* 使用 min-height 确保页面至少占满视口高度 */
+            margin: 0;
+            background-color: #f5f5f5;
+            background-image: url("img/背景.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* 背景图覆盖整个视口 */
+            background-position: center 0%;
+            /* 从顶部开始对齐 */
+            overflow: hidden;
+            /* 隐藏滚动条 */
+        }
+
+        @font-face {
+            font-family: SimSun;
+            src: url('./ghfont.ttf');
+        }
+
+        .container {
+            position: relative;
+            width: 800px;
+            top: -150px;
+            height: 800px;
+            /* 确保顶部有一定间距 */
+        }
+
+        .rotating-image {
+            position: absolute;
+            width: 73%;
+            height: 71%;
+            margin-left: 120px;
+            margin-top: 243px;
+            animation: rotate 20s linear infinite;
+        }
+
+        .rotating-images {
+            position: absolute;
+            width: 110%;
+            height: 100%;
+            margin-left: -30px;
+            margin-top: 105px;
+            /* animation: rotate 20s linear infinite; */
+        }
+
+        .rotating-image-2 {
+            position: absolute;
+            object-fit: cover;
+            background-image: url(./img/椭圆1.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 400px 400px;
+            margin-left: 140px;
+            margin-top: 250px;
+            width: 70%;
+            height: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .rotating-image-2 img {
+            width: 40%;
+            height: 65%
+        }
+
+        .rotating-image-wq {
+            width: 450px;
+            height: 450px;
+            position: absolute;
+            margin-top: 310px;
+            margin-left: 200px;
+        }
+
+        .rotating-image-title {
+            position: absolute;
+            width: 280px;
+            height: 250px;
+            margin-top: -570px;
+            margin-left: 20px;
+        }
+
+        .rotating-image-english {
+            position: absolute;
+            width: 120px;
+            height: 50px;
+            margin-top: -470px;
+            margin-left: 170px;
+        }
+
+        .rotating-content {
+
+            position: absolute;
+            width: 70%;
+            height: 70%;
+            margin-left: 140px;
+            margin-top: 240px;
+            animation: rotate 20s linear infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .point {
+            opacity: 0;
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-color: #333;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .point1 {
+            top: 92%;
+            left: 27%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+        }
+
+        .point2 {
+            top: 10%;
+            left: 75px;
+        }
+
+        .point3 {
+            top: 40%;
+            right: -11px;
+        }
+
+        .point-text {
+            position: absolute;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            transform: translate(-50%, -50%);
+        }
+
+        /* 内容区域的高度占满视口，但不超过内容实际高度 */
+        .content-container {
+            flex: 1;
+            /* 占用剩余空间 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+
+        }
+
+        /* 内容区域的底部留白 */
+        .bottom-spacer {
+            height: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content-container">
+
+        <div class="container">
+            <img src="img/椭圆 1-1.png" class="rotating-image-wq">
+            <img src="img/动物072.png" alt="旋转图片" class="rotating-image">
+            <img src="img/图层59.png" alt="旋转图片" class="rotating-images">
+            <div class="rotating-image-2">
+                <img src="img/窗花041.png" alt="旋转图片">
+            </div>
+            <div class="rotating-content">
+                <a href="sub2.html" target="_blank">
+                    <div class="point point1">
+                        <div class="point-text">匠薪</div>
+                    </div>
+                </a>
+                <a href="sub3.html" target="_blank">
+                    <div class="point point2">
+                        <div class="point-text">溯源</div>
+                    </div>
+                </a>
+                <a href="sub1.html" target="_blank">
+                    <div class="point point3">
+                        <div class="point-text">艺韵</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <!-- 底部留白 -->
+        <div class="bottom-spacer"></div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>艺匠风华</title>
+    <!-- 引入AOS动画库 -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .bottom {
+            height: 420px;
+            display: flex;
+            justify-content: center;
+            background-image: url(./image/所有的背景.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .bottom img {
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .top {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background-image: url(./image/艺匠风华/匠薪：艺匠风华01.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top .title {
+            position: absolute;
+            width: 90%;
+            margin-top: -4%;
+        }
+
+        .paper-cutting {
+            width: 90%;
+            height: 85%;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .content-section1,
+        .content-section2,
+        .content-section3,
+        .content-section4 {
+            width: 100%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/所有的背景.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        .content-section1 .left1 {
+            width: 75%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/2/JIAOSHULAN.png);
+            background-size: 100% 900px;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+
+        .content-section1 .right1 {
+            width: 20%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/2/矩形7.png);
+            background-position: center;
+            background-size: 330px 855px;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section1 .right1 .imgT {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section1 .right1 .imgB {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section1 .left1 .text {
+            width: 24%;
+            height: 800px;
+            display: flex;
+            margin-top: 10px;
+            padding: 40px;
+        }
+
+        .content-section1 .left1 .text .title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section1 .left1 .text .details {
+            margin-right: 20px;
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section2 .left1 {
+            width: 75%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/3/ZHANGYONGSHOU.png);
+            background-size: 100% 900px;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+
+        .content-section2 .right1 {
+            width: 20%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/3/矩形7.png);
+            background-position: center;
+            background-size: 330px 855px;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section2 .right1 .imgT {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section2 .right1 .imgB {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section2 .left1 .text {
+            width: 25%;
+            height: 800px;
+            display: flex;
+            margin-top: 10px;
+            padding: 40px;
+        }
+
+        .content-section2 .left1 .text .title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section2 .left1 .text .details {
+            margin-right: 20px;
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section3 .left1 {
+            width: 75%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/4/WANGLAOSHANG.png);
+            background-size: 100% 900px;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+
+        .content-section3 .right1 {
+            width: 20%;
+            min-height: 800px;
+            position: relative;
+            background-image: url(./image/艺匠风华/4/矩形7.png);
+            background-position: center;
+            background-size: 330px 855px;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section3 .right1 .imgT {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section3 .right1 .imgB {
+            width: 300px;
+            height: 430px;
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section3 .left1 .text {
+            width: 25%;
+            height: 800px;
+            margin-top: 10px;
+            display: flex;
+            padding: 40px;
+        }
+
+        .content-section3 .left1 .text .title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section3 .left1 .text .details {
+            margin-right: 20px;
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .paper-cutting-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .paper-cutting-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            padding: 20px;
+        }
+
+
+
+
+        /* 添加旋转动画关键帧 */
+        @keyframes rotate360 {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+
+
+        /* 添加动画效果的CSS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px 5vw 20px 20px;
+        }
+
+        .content-section4 .text-description {
+            width: 130px;
+            height: 610px;
+            object-fit: cover;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            color: #fff;
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+        }
+
+        /* 轮播图样式 */
+        .carousel-container {
+            width: 300px;
+            height: 860px;
+            /* 调整高度以容纳两行图片 */
+            position: relative;
+            overflow: hidden;
+            margin: 10px 0;
+            cursor: grab;
+            /* 显示抓取光标 */
+        }
+
+        .carousel-container:active {
+            cursor: grabbing;
+            /* 拖动时显示抓取中光标 */
+        }
+
+        .carousel-slide {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            transition: transform 0.5s ease;
+            will-change: transform;
+            /* 优化性能 */
+        }
+
+        .carousel-item {
+            width: 300px;
+            height: 860px;
+            /* 调整高度以容纳两行图片 */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .carousel-image {
+            width: 300px;
+            height: 430px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .carousel-image img {
+            width: 75%;
+            height: 75%;
+            object-fit: cover;
+        }
+
+        .carousel-controls {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .carousel-controls button {
+            background: rgba(255, 255, 255, 0.7);
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .carousel-controls button:hover {
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .carousel-dots {
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            gap: 8px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+        }
+
+        .carousel-dot.active {
+            background-color: white;
+        }
+
+        .text-title {
+            display: flex;
+            letter-spacing: 15px;
+            justify-content: space-between;
+        }
+
+        .text-title span {
+            display: block;
+        }
+
+        .text-title:not(:empty) {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <!-- 寻根探源 -->
+        <div class="top">
+            <img class="title" src="./image/艺匠风华/匠薪：艺匠风华01标题.png" data-aos="fade-down" data-aos-duration="1000" />
+
+        </div>
+
+        <div class="section content-section1">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="left1">
+                    <div class="text">
+                        <div class="details fade-up">
+                            剪纸艺人群体多为民间女性，她们以剪刀为笔书写生活。陕西旬邑的库淑兰，获联合国教科文组织“民间艺术大师”称号，其“剪花娘子”彩纸拼贴作品，在黄土高原的贫瘠里，构建出绚烂精神宇宙。
+                        </div>
+                        <div class="title fade-up" id="disc-title">
+                            库淑兰
+                        </div>
+                    </div>
+                </div>
+                <div class="right1">
+                    <div class="carousel-container fade-up">
+                        <div class="carousel-slide" id="carousel1">
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/2/图层45.png" />
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/2/图层46.png" />
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/2/图层47.png" />
+                                </div>
+                            </div>
+                            <!-- 可以添加更多组合 -->
+                        </div>
+                        <div class="carousel-controls">
+
+                        </div>
+                        <div class="carousel-dots" id="dots1"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section content-section2">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="left1">
+                    <div class="text">
+                        <div class="details fade-up">
+                            江苏扬州张永寿祖孙三代，以剪“花样”为生，从鞋花匠人转型艺术大师，让剪纸从市井走进艺术殿堂。
+                        </div>
+                        <div class="title fade-up" id="disc-title">
+                            张永寿
+                        </div>
+                    </div>
+                </div>
+                <div class="right1">
+                    <div class="carousel-container fade-up">
+                        <div class="carousel-slide" id="carousel2">
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/3/图层60.png" />
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/3/图层64.png" />
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/3/图层56.png" />
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/3/图层57.png" />
+                                </div>
+                            </div>
+                            <!-- 可以添加更多组合 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section content-section3">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="left1">
+                    <div class="text">
+                        <div class="details fade-up">
+                            河北蔚县王老赏革新染色技法，把戏曲人物刻得“细若发丝”，开创蔚县窗花的黄金时代。
+                        </div>
+                        <div class="title fade-up" id="disc-title">
+                            王老赏
+                        </div>
+                    </div>
+                </div>
+                <div class="right1">
+                    <div class="carousel-container fade-up">
+                        <div class="carousel-slide" id="carousel3">
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/4/图层61.png" />
+                                </div>
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/4/图层62.png" />
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="carousel-image">
+                                    <img src="./image/艺匠风华/4/图层63.png" />
+                                </div>
+                            </div>
+                            <!-- 可以添加更多组合 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 第四部分：特殊技法 -->
+        <div class="section content-section4">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/艺匠风华/5/图层65.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="right-area">
+                        <div class="text-content text-description fade-up">
+                            在剪纸艺人中，有不识文字却“胸有成竹”的农村妇女，如陕西安塞的曹佃祥（左）；也有融合现代审美的创新者，如山西的苏兰花（右）。他们以手传心，让剪纸超越技艺，成为“活着的文化遗产”。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 参考资料部分 -->
+        <div class="bottom" data-aos="fade" data-aos-duration="1000">
+            <img src="./image/最下面的资料背景.png" />
+        </div>
+    </div>
+
+    <script src="../jq.js"></script>
+    <script src="./js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            function formatHeaderTitle() {
+                const titleElement = $('#disc-title');
+                const titleText = titleElement.text();
+
+                if (titleText.length > 1) {
+                    // 清空原内容
+                    titleElement.empty();
+
+                    // 将每个字添加为单独的span
+                    for (let i = 0; i < titleText.length; i++) {
+                        titleElement.append($('<span>').text(titleText[i]));
+                    }
+                }
+            }
+        });
+        // 轮播图功能
+        document.addEventListener('DOMContentLoaded', function () {
+            // 初始化所有轮播图
+            initCarousel('carousel1', 'dots1');
+            initCarousel('carousel2', 'dots2');
+            initCarousel('carousel3', 'dots3');
+
+            function initCarousel(carouselId, dotsId) {
+                const carousel = document.getElementById(carouselId);
+                const carouselContainer = carousel.parentElement;
+                const dotsContainer = document.getElementById(dotsId);
+                const slides = carousel.querySelectorAll('.carousel-item');
+                let currentIndex = 0;
+                let autoPlayInterval;
+                let isDragging = false;
+                let startY = 0;
+                let startTranslateY = 0;
+
+
+
+                // 更新轮播图位置
+                function updateCarousel(translateY = null) {
+                    if (translateY !== null) {
+                        carousel.style.transform = `translateY(${translateY}px)`;
+                        return;
+                    }
+
+                    const slideHeight = slides[0].clientHeight;
+                    carousel.style.transform = `translateY(-${currentIndex * slideHeight}px)`;
+
+                }
+
+                // 跳转到指定幻灯片
+                function goToSlide(index) {
+                    currentIndex = index;
+                    updateCarousel();
+                }
+
+
+                // 开始自动轮播
+                function startAutoPlay() {
+                    stopAutoPlay(); // 先清除可能存在的定时器
+                    autoPlayInterval = setInterval(() => {
+                        currentIndex = (currentIndex + 1) % slides.length;
+                        updateCarousel();
+                    }, 5000);
+                }
+
+                // 停止自动轮播
+                function stopAutoPlay() {
+                    if (autoPlayInterval) {
+                        clearInterval(autoPlayInterval);
+                        autoPlayInterval = null;
+                    }
+                }
+
+                // 鼠标悬浮停止轮播
+                carouselContainer.addEventListener('mouseenter', stopAutoPlay);
+                carouselContainer.addEventListener('mouseleave', startAutoPlay);
+
+                // 拖动功能
+                carouselContainer.addEventListener('mousedown', (e) => {
+                    isDragging = true;
+                    startY = e.clientY;
+                    startTranslateY = -currentIndex * slides[0].clientHeight;
+                    carousel.style.transition = 'none'; // 拖动时取消过渡效果
+                    e.preventDefault();
+                });
+
+                document.addEventListener('mousemove', (e) => {
+                    if (!isDragging) return;
+
+                    const deltaY = e.clientY - startY;
+                    const translateY = startTranslateY + deltaY;
+
+                    // 限制拖动范围
+                    const maxTranslateY = 0;
+                    const minTranslateY = -(slides.length - 1) * slides[0].clientHeight;
+
+                    if (translateY <= maxTranslateY && translateY >= minTranslateY) {
+                        updateCarousel(translateY);
+                    }
+                });
+
+                document.addEventListener('mouseup', () => {
+                    if (!isDragging) return;
+
+                    isDragging = false;
+                    carousel.style.transition = 'transform 0.5s ease'; // 恢复过渡效果
+
+                    // 计算最接近的幻灯片索引
+                    const currentTranslateY = parseFloat(carousel.style.transform.replace('translateY(', '').replace('px)', '')) || 0;
+                    const slideHeight = slides[0].clientHeight;
+                    let nearestIndex = Math.round(Math.abs(currentTranslateY) / slideHeight);
+
+                    // 确保索引在有效范围内
+                    nearestIndex = Math.max(0, Math.min(nearestIndex, slides.length - 1));
+                    currentIndex = nearestIndex;
+
+                    updateCarousel();
+                });
+
+                // 触摸事件支持
+                carouselContainer.addEventListener('touchstart', (e) => {
+                    isDragging = true;
+                    startY = e.touches[0].clientY;
+                    startTranslateY = -currentIndex * slides[0].clientHeight;
+                    carousel.style.transition = 'none';
+                    stopAutoPlay();
+                }, { passive: false });
+
+                document.addEventListener('touchmove', (e) => {
+                    if (!isDragging) return;
+
+                    const deltaY = e.touches[0].clientY - startY;
+                    const translateY = startTranslateY + deltaY;
+
+                    // 限制拖动范围
+                    const maxTranslateY = 0;
+                    const minTranslateY = -(slides.length - 1) * slides[0].clientHeight;
+
+                    if (translateY <= maxTranslateY && translateY >= minTranslateY) {
+                        updateCarousel(translateY);
+                        e.preventDefault(); // 防止页面滚动
+                    }
+                }, { passive: false });
+
+                document.addEventListener('touchend', () => {
+                    if (!isDragging) return;
+
+                    isDragging = false;
+                    carousel.style.transition = 'transform 0.5s ease';
+
+                    // 计算最接近的幻灯片索引
+                    const currentTranslateY = parseFloat(carousel.style.transform.replace('translateY(', '').replace('px)', '')) || 0;
+                    const slideHeight = slides[0].clientHeight;
+                    let nearestIndex = Math.round(Math.abs(currentTranslateY) / slideHeight);
+
+                    // 确保索引在有效范围内
+                    nearestIndex = Math.max(0, Math.min(nearestIndex, slides.length - 1));
+                    currentIndex = nearestIndex;
+
+                    updateCarousel();
+                    startAutoPlay();
+                });
+
+                // 初始化
+                updateCarousel();
+                startAutoPlay();
+            }
+        });
+        // 初始化AOS动画库
+        AOS.init({
+            once: false, // 是否只触发一次动画
+            offset: 120, // 触发动画的偏移量
+            delay: 0, // 延迟时间
+            duration: 800 // 动画持续时间
+        });
+
+        // 滚动时添加动画效果
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-up');
+
+            function checkScroll() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+
+            // 初始检查
+            checkScroll();
+
+            // 滚动时检查
+            window.addEventListener('scroll', checkScroll);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地域风情</title>
+    <!-- 引入AOS动画库 -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .bottom {
+            height: 420px;
+            display: flex;
+            justify-content: center;
+            background-image: url(./image/所有的背景.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .bottom img {
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .top {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background-image: url(./image/地域风情/匠薪：地域风情01.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top .title {
+            position: absolute;
+            width: 90%;
+            margin-top: -2%;
+        }
+
+        /* 剪纸技法部分样式 */
+        .content-section1,
+        .content-section2,
+        .content-section3 {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            background-image: url(./image/所有的背景.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .paper-cutting {
+            width: 90%;
+            height: 85%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .paper-cutting-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .paper-cutting-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            padding: 20px;
+        }
+
+        .left-area {
+            padding-left: 15%;
+            margin-top: 0;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cutting-sample {
+            width: 120px;
+            height: 120px;
+            margin: 10px 0;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .content-section1 .sample1 {
+            width: 260px;
+            height: 420px;
+            background-image: url(./image/地域风情/匠薪：地域风情02图1加字.png);
+            background-size: 1450px 880px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .sample2 {
+            width: 260px;
+            height: 360px;
+            background-image: url(./image/地域风情/匠薪：地域风情02图3加字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .left-area {
+            margin-top: 7%;
+        }
+
+        .content-section2 .sample1 {
+            width: 260px;
+            height: 280px;
+            background-image: url(./image/地域风情/匠薪：地域风情02图5加字.png);
+            background-size: 1500px 900px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .sample2 {
+            width: 260px;
+            height: 340px;
+            background-image: url(./image/地域风情/匠薪：地域风情02图7加字.png);
+            background-size: 1500px 900px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 添加旋转动画关键帧 */
+        @keyframes rotate360 {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .cutting-label {
+            margin: 5px 0 20px 0;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+        }
+
+
+
+        .center-area {
+            padding-left: 5%;
+            height: 100%;
+            display: flex;
+            padding-top: 8%;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cutting-artwork {
+            width: 260px;
+            height: 260px;
+            margin: 10px 0;
+            position: relative;
+        }
+
+
+        .content-section1 .artwork1 {
+            background-image: url(./image/地域风情/匠薪：地域风情02图2加字.png);
+            background-size: 1450px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .artwork2 {
+            background-image: url(./image/地域风情/匠薪：地域风情02图4加字.png);
+            background-size: 1450px 800px;
+            background-position: center;
+            height: 365px;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .artwork1 {
+            background-image: url(./image/地域风情/匠薪：地域风情02图6加字.png);
+            background-size: 1500px 900px;
+            height: 280px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .artwork2 {
+            background-image: url(./image/地域风情/匠薪：地域风情02图8加字.png);
+            background-size: 1650px 900px;
+            background-position: center;
+            height: 300px;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .artwork2 {
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图2.png);
+            background-size: 1500px 900px;
+            height: 280px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section2 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section3 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .text-content {
+            margin: 10px 0;
+            position: relative;
+        }
+
+        .content-section1 .text-title {
+            width: 90px;
+            height: 300px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02标题.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section2 .text-title {
+            width: 90px;
+            height: 300px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法03标题.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            margin-top: -10px;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section3 .text-title {
+            width: 90px;
+            height: 300px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04标题.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .text-description {
+            width: 130px;
+            height: 610px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04正文.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+
+        /* 添加动画效果的CSS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <!-- 艺韵：塑艺技法 -->
+        <div class="top">
+            <img class="title" src="./image/地域风情/匠薪：地域风情01标题.png" data-aos="fade-down" data-aos-duration="1000" />
+        </div>
+
+        <!-- 艺韵：剪纸技法 -->
+        <div class="section content-section1">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/地域风情/匠薪：地域风情02.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+
+                        <div class="cutting-sample sample2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+                        <div class="cutting-artwork artwork1 fade-up">
+                        </div>
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            中国剪纸因地理文化差异形成多元风格：黄河流域北方粗犷见长，陕西安塞剪纸“抓髻娃娃”保留原始图腾意象，线条简练如汉画像石；山西浮山“蛇盘兔”融合农耕信仰，造型稚拙雄浑。河北蔚县以戏曲人物窗花闻名，刻刀细腻、染色浓丽，体现戏曲之乡的文化浸润。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section content-section2">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/地域风情/匠薪：地域风情02.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+
+                        <div class="cutting-sample sample2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+                        <div class="cutting-artwork artwork1 fade-up">
+                        </div>
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            长江流域尽显南方灵秀，江苏扬州剪纸以“剪花娘子”张永寿为代表，花卉纹样细如游丝，透着江南文人意趣；浙江乐清细纹刻纸在厘米内刻十余条线，用于龙船灯装饰，工艺极致精巧。 合楚文化浪漫，纹样中神鸟怪兽频现，充满神秘气息。边疆少数民族地区则别具一格，苗族剪纸以“人马龙蛇”图腾记录迁徙历史；傣族剪纸融入佛教元素；满族“嬷嬷人”剪纸以立体造型传承萨满信仰，共同构筑剪纸艺术的地域谱系。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 参考资料部分 -->
+        <div class="bottom" data-aos="fade" data-aos-duration="1000">
+            <img src="./image/最下面的资料背景.png" />
+        </div>
+    </div>
+
+    <!-- 引入AOS动画库JS -->
+    <script src="./js/main.js"></script>
+    <script>
+        // 初始化AOS动画库
+        AOS.init({
+            once: false, // 是否只触发一次动画
+            offset: 120, // 触发动画的偏移量
+            delay: 0, // 延迟时间
+            duration: 800 // 动画持续时间
+        });
+
+        // 滚动时添加动画效果
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-up');
+
+            function checkScroll() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+
+            // 初始检查
+            checkScroll();
+
+            // 滚动时检查
+            window.addEventListener('scroll', checkScroll);
+        });
+    </script>
+</body>
+
+</html>

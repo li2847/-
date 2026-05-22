@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>起源轶事</title>
+    <!-- 引入AOS动画库 -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .bottom {
+            height: 420px;
+            display: flex;
+            justify-content: center;
+            background-image: url(./image/所有的背景.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .bottom img {
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .top {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法01.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top .title {
+            position: absolute;
+            width: 60%;
+            margin-top: -2%;
+        }
+
+        /* 剪纸技法部分样式 */
+        .content-section1,
+        .content-section2,
+        .content-section3 {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            background-image: url(./image/所有的背景.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        .paper-cutting {
+            width: 90%;
+            height: 85%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .paper-cutting-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .paper-cutting-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            padding: 20px;
+        }
+
+        .left-area {
+            padding-left: 15%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cutting-sample {
+            width: 120px;
+            height: 120px;
+            margin: 10px 0;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section1 .left-area {
+            padding-top: 15%;
+        }
+
+        .content-section2 .left-area {
+            padding-left: 6%;
+            padding-top: 22%;
+
+        }
+
+        .content-section3 .left-area {
+            padding-top: 5%;
+        }
+
+        .content-section1 .sample1 {
+            width: 400px;
+            height: 600px;
+            background-image: url(./image/起源轶事/溯源：起源轶事02图.png);
+            background-size: 1450px 880px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .sample1 {
+            width: 460px;
+            height: 400px;
+            bottom: -76px;
+            background-image: url(./image/起源轶事/溯源：起源轶事03图.png);
+            background-size: 1440px 850px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 添加旋转动画关键帧 */
+        @keyframes rotate360 {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .content-section3 .sample1 {
+            width: 370px;
+            height: 360px;
+            background-image: url(./image/起源轶事/图层49.png);
+            background-size: 360px 360px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 2px dashed #bea692;
+            border-radius: 50%;
+            box-sizing: border-box;
+            position: relative;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-end;
+            animation: rotate360 20s linear infinite;
+        }
+
+        .content-section3 .sample1 img {}
+
+        /* 创建一个伪元素来实现背景旋转，而不影响内容定位 */
+        .content-section3 .sample1::before {
+            /* content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(./image/起源轶事/图层49.png);
+            background-size: 360px 360px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            animation: rotate360 20s linear infinite;
+            z-index: -1; */
+        }
+
+        /* 移除原来的背景图片 */
+        .content-section3 .sample1 {
+            background-image: none;
+        }
+
+        .cutting-label {
+            margin: 5px 0 20px 0;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+        }
+
+
+
+
+        .center-area {
+            padding-left: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 60px;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content-section2 .center-area {
+            padding-top: 25%;
+        }
+
+        .content-section3 .center-area {
+            padding-top: 25%;
+            padding-left: 5%;
+        }
+
+        .cutting-artwork {
+            width: 260px;
+            height: 280px;
+            margin: 10px 0;
+            position: relative;
+        }
+
+
+        .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section2 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section3 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .text-content {
+            margin: 10px 0;
+            position: relative;
+        }
+
+        .content-section1 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section1 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section2 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section2 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section3 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section3 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            margin-top: -10px;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+
+        /* 添加动画效果的CSS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .content-section3 .label1 {
+            width: 400px;
+            height: 80px;
+            background-image: url(./image/起源轶事/南朝对鸟透雕金片.png);
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label2 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/起源轶事/北朝对马.png);
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label3 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/起源轶事/北朝对猴.png);
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .center-area {
+            padding-top: 5%
+        }
+
+        .content-section3 .artwork1 {
+            background-image: url(./image/起源轶事/图层50.png);
+            height: 250px;
+            background-position: center;
+            animation: rotate360 20s linear infinite;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .artwork2 {
+            background-image: url(./image/起源轶事/图层47.png);
+            height: 280px;
+            width: 280px;
+            animation: rotate360 20s linear infinite;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .text-title {
+            display: flex;
+            letter-spacing: 15px;
+            justify-content: space-between;
+        }
+
+        .text-title span {
+            display: block;
+        }
+
+        .text-title:not(:empty) {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <!-- 艺韵：塑艺技法 -->
+        <div class="top">
+            <img class="title" src="./image/起源轶事/组 1.png" data-aos="fade-down" data-aos-duration="1000" />
+        </div>
+
+        <!-- 艺韵：剪纸技法 -->
+        <div class="section content-section1">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/起源轶事/溯源：起源轶事02.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+
+                    </div>
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            剪纸的起源常与传说及民俗紧密相连。“桐叶封弟”记载周成王以梧桐叶剪成玉珪分封弟弟，成为早期薄片雕刻的文字记载。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            桐叶封弟
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第三部分：彩色剪纸 -->
+        <div class="section content-section2">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/起源轶事/溯源：起源轶事03.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            汉武帝时期，方士李少翁用麻纸剪出李夫人影像，通过光影投射慰藉帝王思念，被视为剪纸与皮影结合的早期案例。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            麻纸成像
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 寻根探源 -->
+        <div class="section content-section3">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/历史履印/溯源：历史履印04.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up" style="object-fit: cover;">
+                            <img src="./image/起源轶事/图层49.png" style="width: 350px;height: 350px;" />
+                        </div>
+                        <div class="cutting-label label1 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+                        <div class="cutting-artwork artwork1 fade-up">
+
+                        </div>
+
+                        <div class="cutting-label label2 fade-up">
+
+                        </div>
+
+
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                        <div class="cutting-label label3 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            魏晋时期，“剪纸彩人”“镂金作胜”等木说证却簇纸彩俗为盛行，出土邢人祈、禳福立《荆楚岁时记》载春日剪燕戴之，体现剪纸从对称构图到寓意成型，成为民俗活动重要载体，如新疆出土北朝对马、对猴，南朝对鸟透雕金片，印证剪纸早期轨迹。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            魏晋时期
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 参考资料部分 -->
+        <div class="bottom" data-aos="fade" data-aos-duration="1000">
+            <img src="./image/最下面的资料背景.png" />
+        </div>
+    </div>
+
+    <!-- 引入AOS动画库JS -->
+    <script src="../jq.js"></script>
+    <script src="./js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            function formatHeaderTitle() {
+                const titleElement = $('#disc-title');
+                const titleText = titleElement.text();
+
+                if (titleText.length > 1) {
+                    // 清空原内容
+                    titleElement.empty();
+
+                    // 将每个字添加为单独的span
+                    for (let i = 0; i < titleText.length; i++) {
+                        titleElement.append($('<span>').text(titleText[i]));
+                    }
+                }
+            }
+        });
+        // 初始化AOS动画库
+        AOS.init({
+            once: false, // 是否只触发一次动画
+            offset: 120, // 触发动画的偏移量
+            delay: 0, // 延迟时间
+            duration: 800 // 动画持续时间
+        });
+
+        // 滚动时添加动画效果
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-up');
+
+            function checkScroll() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+
+            // 初始检查
+            checkScroll();
+
+            // 滚动时检查
+            window.addEventListener('scroll', checkScroll);
+        });
+    </script>
+</body>
+
+</html>

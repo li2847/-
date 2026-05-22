@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>承新致远</title>
+
+    <!-- 引入AOS动画库 -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <script src="../jq.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .bottom {
+            height: 420px;
+            display: flex;
+            justify-content: center;
+            background-image: url(./image/所有的背景.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .bottom img {
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .top {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background-image: url(./image/承新致远/匠薪：承新至远01.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top .title {
+            position: absolute;
+            width: 90%;
+            height: 100vh;
+            margin-top: -2%;
+        }
+
+        /* 剪纸技法部分样式 */
+        .content-section1,
+        .content-section2,
+        .content-section3 {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            background-image: url(./image/所有的背景.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        .paper-cutting {
+            width: 90%;
+            height: 85%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .paper-cutting-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .paper-cutting-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            padding: 20px;
+        }
+
+        .left-area {
+            padding-left: 15%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cutting-sample {
+            width: 120px;
+            height: 120px;
+            margin: 10px 0;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bt {
+            display: flex;
+        }
+
+        .content-section1 .bt .left-label {
+            width: 312px;
+            height: 40px;
+            background-image: url(./image/承新致远/艺韵：民俗瑰宝02图2的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .bt .left-artwork {
+            background-image: url(./image/承新致远/匠薪：承新至远02图2.png);
+            background-size: 1450px 800px;
+            height: 270px;
+            position: relative;
+            width: 360px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .tp {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content-section1 .bt .left-label1 {
+            width: 312px;
+            height: 40px;
+            background-image: url(./image/民俗瑰宝/艺韵：民俗瑰宝02图3的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .bt .left-artwork1 {
+            background-image: url(./image/承新致远/匠薪：承新至远02图3.png);
+            background-size: 1450px 800px;
+            height: 270px;
+            position: relative;
+            width: 440px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .bt .left-label {
+            width: 312px;
+            height: 40px;
+            background-image: url(./image/承新致远/艺韵：民俗瑰宝02图2的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .bt .left-artwork {
+            background-image: url(./image/承新致远/匠薪：承新至远03图2.png);
+            background-size: 1450px 800px;
+            height: 220px;
+            position: relative;
+            width: 250px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .tp {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content-section2 .bt .left-label1 {
+            width: 312px;
+            height: 40px;
+            background-image: url(./image/民俗瑰宝/艺韵：民俗瑰宝02图3的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .bt .left-artwork1 {
+            background-image: url(./image/承新致远/匠薪：承新至远03图3.png);
+            background-size: 1450px 780px;
+            height: 220px;
+            position: relative;
+            width: 360px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .sample1 {
+            width: 260px;
+            height: 250px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图1.png);
+            background-size: 1450px 880px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .sample2 {
+            width: 260px;
+            height: 200px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图2.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            animation: rotate360 20s linear infinite;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .sample1 {
+            width: 300px;
+            height: 400px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法03图1.png);
+            background-size: 1440px 850px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 添加旋转动画关键帧 */
+        @keyframes rotate360 {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .content-section3 .sample1 {
+            width: 380px;
+            height: 380px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图一.png);
+            background-size: 1440px 850px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 2px dashed #bea692;
+            /* 白色虚线边框 */
+            border-radius: 50%;
+            /* 圆形边框 */
+            box-sizing: border-box;
+            /* 确保边框不改变元素尺寸 */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 创建一个伪元素来实现背景旋转，而不影响内容定位 */
+        .content-section3 .sample1::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图一.png);
+            background-size: 1480px 780px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            animation: rotate360 20s linear infinite;
+            z-index: -1;
+        }
+
+        /* 移除原来的背景图片 */
+        .content-section3 .sample1 {
+            background-image: none;
+        }
+
+        .cutting-label {
+            margin: 5px 0 20px 0;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+        }
+
+
+        .content-section1 .label1 {
+            width: 70px;
+            height: 40px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图1的字.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .label2 {
+            width: 70px;
+            height: 40px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图2的字.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .label3 {
+            width: 250px;
+            height: 40px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图3及4的字.png);
+            background-size: 1365px 680px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .label1 {
+            width: 260px;
+            height: 80px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法03图1的字.png);
+            background-size: 1450px 880px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .label3 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法03图2的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label1 {
+            width: 300px;
+            height: 80px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图1的字.png);
+            background-size: 1450px 880px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label3 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图2的字.png);
+            background-size: 1290px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .center-area {
+            padding-left: 15%;
+            height: 100%;
+            display: flex;
+            padding-top: 60px;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content-section2 .center-area {}
+
+        .content-section3 .center-area {
+            padding-top: 25%;
+            padding-left: 5%;
+        }
+
+        .cutting-artwork {
+            width: 580px;
+            height: 320px;
+            margin: 10px 0;
+            position: relative;
+        }
+
+
+        .content-section1 .artwork1 {
+            background-image: url(./image/承新致远/匠薪：承新至远02图1.png);
+            background-size: 1450px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .artwork2 {
+            background-image: url(./image/承新致远/匠薪：承新至远02图1.png);
+            background-size: 1450px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .artwork2 {
+            background-image: url(./image/承新致远/匠薪：承新至远03图1.png);
+            background-size: 1500px 800px;
+            height: 390px;
+            width: 600px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .left-area {
+            padding-left: 10%;
+            padding-top: 5%;
+        }
+
+        .content-section3 .artwork2 {
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法04图2.png);
+            background-size: 1450px 800px;
+            height: 250px;
+            width: 360px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section2 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section3 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .text-content {
+            margin: 10px 0;
+            position: relative;
+        }
+
+        .content-section1 .text-title {
+            width: 90px;
+            height: 300px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02标题.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section2 .text-title {
+            width: 90px;
+            height: 300px;
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法03标题.png);
+            background-size: 1450px 700px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .text-title {
+            display: flex;
+            letter-spacing: 15px;
+            justify-content: space-between;
+        }
+
+        .text-title span {
+            display: block;
+        }
+
+        .text-title:not(:empty) {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+
+        .content-section3 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+
+        }
+
+        .content-section3 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+
+        @media screen and (max-width: 1680px) {
+            .paper-cutting {
+                width: 98%;
+            }
+
+
+
+            .content-section1 .sample1 {
+                width: 280px;
+                height: 360px;
+                background-size: 1560px 945px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 280px;
+                height: 220px;
+                background-size: 1390px 750px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 320px;
+                height: 450px;
+                background-size: 1540px 910px;
+                /* 等比例缩放 */
+            }
+
+            .content-section3 .sample1 {
+                width: 320px;
+                height: 360px;
+                background-size: 1280px 760px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 280px;
+                height: 310px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 1560px 860px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 1560px 860px;
+                /* 等比例缩放 */
+                height: 270px;
+            }
+
+            .content-section1 .text-title,
+            .content-section2 .text-title,
+            .content-section3 .text-title {
+                background-size: 1560px 750px;
+                /* 等比例缩放 */
+            }
+
+
+        }
+
+        /* 添加响应式设计 */
+        @media screen and (max-width: 1440px) {
+            .paper-cutting {
+                width: 98%;
+            }
+
+            .content-section1 .sample1 {
+                width: 280px;
+                height: 270px;
+                background-size: 1560px 945px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 280px;
+                height: 220px;
+                background-size: 1390px 750px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 320px;
+                height: 450px;
+                background-size: 1540px 910px;
+                /* 等比例缩放 */
+            }
+
+            @keyframes rotate {
+                from {
+                    transform: rotate(0deg);
+                }
+
+                to {
+                    transform: rotate(-360deg);
+                }
+            }
+
+            .content-section3 .sample1 {
+                width: 320px;
+                height: 360px;
+                animation: rotate 20s linear infinite;
+                background-size: 1280px 760px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 280px;
+                height: 310px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 1560px 860px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 1560px 860px;
+                /* 等比例缩放 */
+                height: 270px;
+            }
+
+
+        }
+
+        @media screen and (max-width: 1200px) {
+            .paper-cutting {
+                width: 95%;
+            }
+
+            .left-area,
+            .center-area {
+                padding-left: 5%;
+            }
+
+            .content-section1 .sample1 {
+                width: 220px;
+                height: 210px;
+                background-size: 1230px 745px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 220px;
+                height: 170px;
+                background-size: 1090px 590px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 250px;
+                height: 350px;
+                background-size: 1200px 710px;
+                /* 等比例缩放 */
+            }
+
+            .content-section3 .sample1 {
+                width: 250px;
+                height: 280px;
+                background-size: 1000px 590px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 220px;
+                height: 240px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 1230px 680px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 1230px 680px;
+                /* 等比例缩放 */
+                height: 210px;
+            }
+
+
+        }
+
+        @media screen and (max-width: 992px) {
+            .paper-cutting-content {
+                flex-direction: column;
+                align-items: center;
+                padding: 10px;
+            }
+
+            .left-area,
+            .center-area {
+                padding: 10px;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                height: auto;
+            }
+
+            .content-section2 .center-area,
+            .content-section3 .center-area {
+                padding-top: 10px;
+            }
+
+            .cutting-sample,
+            .cutting-label,
+            .cutting-artwork,
+            .text-content {
+                margin: 5px;
+            }
+
+            .content-section1 .sample1 {
+                width: 180px;
+                height: 170px;
+                background-size: 1000px 610px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 180px;
+                height: 140px;
+                background-size: 890px 485px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 180px;
+                height: 240px;
+                background-size: 860px 510px;
+                /* 等比例缩放 */
+            }
+
+            .content-section3 .sample1 {
+                width: 180px;
+                height: 200px;
+                background-size: 720px 425px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 180px;
+                height: 180px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 1000px 550px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 1000px 550px;
+                /* 等比例缩放 */
+                height: 170px;
+            }
+
+            .content-section1 .text-title,
+            .content-section2 .text-title,
+            .content-section3 .text-title {
+                width: 300px;
+                height: 60px;
+                background-size: contain;
+                background-repeat: no-repeat;
+            }
+
+
+
+            .right-area {
+                flex-direction: column-reverse;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .top {
+                height: 70vh;
+            }
+
+            .bottom {
+                height: 300px;
+            }
+
+            .content-section1,
+            .content-section2,
+            .content-section3 {
+                min-height: auto;
+                padding: 40px 0;
+            }
+
+            .paper-cutting {
+                height: auto;
+            }
+
+            .content-section1 .sample1 {
+                width: 150px;
+                height: 145px;
+                background-size: 840px 510px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 150px;
+                height: 115px;
+                background-size: 740px 400px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 150px;
+                height: 200px;
+                background-size: 720px 425px;
+                /* 等比例缩放 */
+            }
+
+            .content-section3 .sample1 {
+                width: 150px;
+                height: 165px;
+                background-size: 600px 355px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 150px;
+                height: 150px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 840px 460px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 840px 460px;
+                /* 等比例缩放 */
+                height: 140px;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            .content-section1 .sample1 {
+                width: 120px;
+                height: 115px;
+                background-size: 670px 410px;
+                /* 等比例缩放 */
+            }
+
+            .content-section1 .sample2 {
+                width: 120px;
+                height: 92px;
+                background-size: 595px 320px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .sample1 {
+                width: 120px;
+                height: 160px;
+                background-size: 575px 340px;
+                /* 等比例缩放 */
+            }
+
+            .content-section3 .sample1 {
+                width: 120px;
+                height: 135px;
+                background-size: 480px 285px;
+                /* 等比例缩放 */
+            }
+
+            .cutting-artwork {
+                width: 120px;
+                height: 120px;
+            }
+
+            .content-section1 .artwork1,
+            .content-section1 .artwork2 {
+                background-size: 670px 370px;
+                /* 等比例缩放 */
+            }
+
+            .content-section2 .artwork2,
+            .content-section3 .artwork2 {
+                background-size: 670px 370px;
+                /* 等比例缩放 */
+                height: 115px;
+            }
+
+
+        }
+
+        /* 添加动画效果的CSS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <!-- 艺韵：塑艺技法 -->
+        <div class="top">
+            <img class="title" src="./image/承新致远/匠薪：承新至远01标题.png" data-aos="fade-down" data-aos-duration="1000" />
+        </div>
+
+        <!-- 艺韵：剪纸技法 -->
+        <div class="section content-section1">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/承新致远/匠薪：承新至远02.png" />
+                </div>
+                <div class="paper-cutting-content">
+
+
+                    <div class="center-area">
+
+                        <div class="tp">
+                            <div class="cutting-artwork artwork2 fade-up">
+
+                            </div>
+
+                        </div>
+                        <div class="bt">
+                            <div class="left">
+                                <div class="cutting-artwork left-artwork fade-up">
+
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="cutting-artwork left-artwork1 fade-up">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            全球化与现代化浪潮里，剪纸艺术经历创造性转化。高校学者提取民间纹样（如中央美院从“抓髻娃娃”取符号
+                            ）用于现代服饰、文创；非遗传承人借短视频直播“折叠—剪刻—染色”流程，让蔚县剪纸、佛山刻纸等技艺突破地域限制。科技赋能下，激光雕刻拓展剪纸材质（金属、亚克力等
+                            ），数字扫描实现纹样数字化存档与再创作。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第三部分：彩色剪纸 -->
+        <div class="section content-section2">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/承新致远/匠薪：承新至远03.png" />
+                </div>
+                <div class="paper-cutting-content">
+
+
+                    <div class="center-area">
+
+                        <div class="tp">
+                            <div class="cutting-artwork artwork2 fade-up">
+
+                            </div>
+
+                        </div>
+                        <div class="bt">
+                            <div class="left">
+                                <div class="cutting-artwork left-artwork fade-up">
+
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="cutting-artwork left-artwork1 fade-up">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            跨界融合成剪纸发展趋势：与装置艺术结合，如艺术家将传统“门神”放大为公共雕塑；与动画影视合作，像剪纸动画《鹬蚌相争》展现水墨韵味；与教育体系联动，中小学开设剪纸工作坊，培养青少年对非遗的认知。这些探索坚守“镂空成象”核心技艺，赋予剪纸当代叙事能力，使其传承中焕新。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第四部分：特殊技法 -->
+        <div class="section content-section3" style="display: none;">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/塑艺技法/艺韵：塑艺技法04.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+                        <div class="cutting-label label1 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+
+                        <div class="cutting-label label3 fade-up">
+
+                        </div>
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            特殊技法是指剪纸创作中的一些独特方法，（如窗花）、利用对称原理，一次剪刻生成多重图案；熏样技法通过油灯熏制保留底样，实现纹样传承；现代撕纸、烫绘等创新手法。也为传统技艺注入了当代肌理。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            特殊技法
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 参考资料部分 -->
+        <div class="bottom" data-aos="fade" data-aos-duration="1000">
+            <img src="./image/最下面的资料背景.png" />
+        </div>
+    </div>
+
+    <!-- 引入AOS动画库JS -->
+    <script src="./js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            function formatHeaderTitle() {
+                const titleElement = $('#disc-title');
+                const titleText = titleElement.text();
+
+                if (titleText.length > 1) {
+                    // 清空原内容
+                    titleElement.empty();
+
+                    // 将每个字添加为单独的span
+                    for (let i = 0; i < titleText.length; i++) {
+                        titleElement.append($('<span>').text(titleText[i]));
+                    }
+                }
+            }
+        });
+        // 初始化AOS动画库
+        AOS.init({
+            once: false, // 是否只触发一次动画
+            offset: 120, // 触发动画的偏移量
+            delay: 0, // 延迟时间
+            duration: 800 // 动画持续时间
+        });
+
+        // 滚动时添加动画效果
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-up');
+
+            function checkScroll() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+
+            // 初始检查
+            checkScroll();
+
+            // 滚动时检查
+            window.addEventListener('scroll', checkScroll);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>历史履印</title>
+    <!-- 引入AOS动画库 -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .bottom {
+            height: 420px;
+            display: flex;
+            justify-content: center;
+            background-image: url(./image/所有的背景.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .bottom img {
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .top {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            background-image: url(./image/历史履印/溯源：历史履印01.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top .title {
+            position: absolute;
+            top: -6%;
+            width: 90%;
+        }
+
+
+
+
+        /* 添加一个新的白色线元素 */
+        .top .white-line-top {
+            position: absolute;
+            width: 1px;
+            height: 120px;
+            background-color: #fff;
+            top: 63%;
+            left: 23.5%;
+            transform: translateX(-50%);
+        }
+
+        .top .white-line-top::before {
+            content: "";
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #d9a595;
+            border-radius: 50%;
+            top: 0;
+            left: 50%;
+            transform: translate(-40%, -50%);
+        }
+
+        .top .white-line-top1::before {
+            content: "";
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #d9a595;
+            border-radius: 50%;
+            top: 0;
+            left: 50%;
+            transform: translate(-40%, -50%);
+        }
+
+        .top .white-line-top2::before {
+            content: "";
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #d9a595;
+            border-radius: 50%;
+            top: 0;
+            left: 50%;
+            transform: translate(-40%, -50%);
+        }
+
+        .top .white-line-top1 {
+            position: absolute;
+            width: 1px;
+            height: 60px;
+            background-color: #fff;
+            top: 76%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .top .white-line-top2 {
+            position: absolute;
+            width: 1px;
+            height: 70px;
+            background-color: #fff;
+            top: 69%;
+            left: 74%;
+            transform: translateX(-50%);
+        }
+
+        .left1 {
+            position: absolute;
+            left: 22%;
+            top: 78%;
+            transform: translateX(-50%);
+        }
+
+        .left2 {
+            position: absolute;
+            top: 84%;
+            transform: translateX(-50%);
+        }
+
+        .left3 {
+            position: absolute;
+            top: 80%;
+            left: 72%;
+            transform: translateX(-50%);
+        }
+
+        /* 剪纸技法部分样式 */
+        .content-section1,
+        .content-section2,
+        .content-section3 {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            background-image: url(./image/所有的背景.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        .paper-cutting {
+            width: 90%;
+            height: 85%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .paper-cutting-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .paper-cutting-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        .paper-cutting-content {
+            position: relative;
+            width: 100%;
+            min-height: 800px;
+            z-index: 2;
+            display: flex;
+            padding: 20px;
+        }
+
+        .left-area {
+            padding-left: 10%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content-section1 .left-area {
+            padding-top: 3%;
+        }
+
+        .content-section2 .left-area {
+            padding-top: 2%;
+        }
+
+        .cutting-sample {
+            width: 120px;
+            height: 120px;
+            margin: 10px 0;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+
+        .content-section1 .sample1 {
+            width: 360px;
+            height: 360px;
+            background-image: url(./image/历史履印/溯源：历史履印03图1.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 2px dashed #bea692;
+            /* 白色虚线边框 */
+            border-radius: 50%;
+            /* 圆形边框 */
+            box-sizing: border-box;
+            /* 确保边框不改变元素尺寸 */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 创建一个伪元素来实现背景旋转，而不影响内容定位 */
+        .content-section1 .sample1::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(./image/历史履印/溯源：历史履印03图1.png);
+            background-size: 1450px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            animation: rotate360 20s linear infinite;
+            z-index: -1;
+        }
+
+        .content-section1 .sample1 {
+            background-image: none;
+        }
+
+        .content-section1 .sample2 {
+            width: 260px;
+            height: 200px;
+            background-image: url(./image/寻根探源/艺韵：塑艺技法02图2.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            animation: rotate360 20s linear infinite;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .sample1 {
+            width: 380px;
+            height: 300px;
+            background-image: url(./image/历史履印/溯源：历史履印04图1.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 添加旋转动画关键帧 */
+        @keyframes rotate360 {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .content-section3 .sample1 {
+            width: 360px;
+            height: 360px;
+            background-image: url(./image/历史履印/溯源：历史履印02图1.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 2px dashed #bea692;
+            /* 白色虚线边框 */
+            border-radius: 50%;
+            /* 圆形边框 */
+            box-sizing: border-box;
+            /* 确保边框不改变元素尺寸 */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 创建一个伪元素来实现背景旋转，而不影响内容定位 */
+        .content-section3 .sample1::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(./image/历史履印/溯源：历史履印02图1.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            animation: rotate360 20s linear infinite;
+            z-index: -1;
+        }
+
+        /* 移除原来的背景图片 */
+        .content-section3 .sample1 {
+            background-image: none;
+        }
+
+        .content-section3 .artwork2 {
+            width: 200px;
+            height: 200px;
+            background-image: url(./image/历史履印/溯源：历史履印02图2.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 2px dashed #bea692;
+            /* 白色虚线边框 */
+            border-radius: 50%;
+            /* 圆形边框 */
+            box-sizing: border-box;
+            /* 确保边框不改变元素尺寸 */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 创建一个伪元素来实现背景旋转，而不影响内容定位 */
+        .content-section3 .artwork2::before {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: -5px;
+            width: 100%;
+            height: 100%;
+            background-image: url(./image/历史履印/溯源：历史履印02图2.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        /* 移除原来的背景图片 */
+        .content-section3 .artwork2 {
+            background-image: none;
+        }
+
+        .cutting-label {
+            margin: 5px 0 20px 0;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+        }
+
+
+        .content-section1 .label1 {
+            width: 260px;
+            height: 60px;
+            background-image: url(./image/历史履印/溯源：历史履印03图1下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .label3 {
+            width: 250px;
+            height: 40px;
+            background-image: url(./image/历史履印/溯源：历史履印03图2下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .label1 {
+            width: 310px;
+            height: 80px;
+            background-image: url(./image/历史履印/溯源：历史履印04图1下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .label2 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/历史履印/溯源：历史履印04图2下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .label3 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/历史履印/溯源：历史履印04图3下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label1 {
+            width: 300px;
+            height: 80px;
+            background-image: url(./image/历史履印/溯源：历史履印02图1下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .label3 {
+            width: 260px;
+            height: 40px;
+            background-image: url(./image/历史履印/溯源：历史履印02图2下的字.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .center-area {
+            padding-left: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 20%;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content-section1 .center-area {
+            padding-top: 25%;
+
+        }
+
+        .content-section2 .center-area {
+            padding-top: 3%
+        }
+
+        .content-section3 .center-area {
+            padding-top: 18%;
+            padding-left: 5%;
+        }
+
+        .cutting-artwork {
+            width: 260px;
+            height: 280px;
+            margin: 10px 0;
+            position: relative;
+        }
+
+
+        .content-section1 .artwork1 {
+            background-image: url(./image/塑艺技法/艺韵：塑艺技法02图3.png);
+            background-size: 1400px 800px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section1 .artwork2 {
+            background-image: url(./image/历史履印/溯源：历史履印03图2.png);
+            background-size: 1400px 800px;
+            height: 200px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .artwork1 {
+            background-image: url(./image/历史履印/溯源：历史履印04图2.png);
+            background-size: 1400px 800px;
+            height: 190px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section2 .artwork2 {
+            background-image: url(./image/历史履印/溯源：历史履印04图3.png);
+            background-size: 1400px 800px;
+            height: 230px;
+            animation: rotate360 20s linear infinite;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .content-section3 .left-area {
+            padding-top: 5%;
+        }
+
+        .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section1 .right-area {
+            position: absolute;
+            right: 10%;
+        }
+
+        .content-section2 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .content-section3 .right-area {
+            position: absolute;
+            right: 10%;
+            height: 100%;
+            display: flex;
+            padding-top: 50px;
+            padding-right: 20px;
+        }
+
+        .text-content {
+            margin: 10px 0;
+            position: relative;
+        }
+
+        .text-title {
+            display: flex;
+            letter-spacing: 15px;
+            justify-content: space-between;
+        }
+
+        .text-title span {
+            display: block;
+        }
+
+        .text-title:not(:empty) {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+
+        .content-section1 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section1 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            margin-top: -15px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section2 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section2 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            margin-top: -10px;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .content-section3 .text-title {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+        }
+
+        .content-section3 .text-description {
+            height: 700px;
+            /* 添加文字样式 */
+            writing-mode: vertical-rl;
+            /* 竖排文字，从右到左 */
+            text-orientation: upright;
+            /* 文字方向 */
+            color: #fff;
+            margin-top: -10px;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            line-height: 1.8;
+            padding-top: 10px;
+            font-family: "SimSun", "宋体", serif;
+            text-align: justify;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+
+        /* 添加动画效果的CSS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .top-title {
+            /* 文字方向 */
+            color: #fff;
+            /* 棕色文字 */
+            font-size: 1.2vw;
+            font-family: "SimSun", "宋体", serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <!-- 寻根探源 -->
+        <div class="top">
+            <img class="title" src="./image/历史履印/溯源：历史履印01标题.png" data-aos="fade-down" data-aos-duration="1000" />
+            <div class="white-line-top"></div> <!-- 添加这一行 -->
+            <div class="left1 top-title" data-aos="fade-down" data-aos-duration="1100">唐代</div>
+            <div class="white-line-top1"></div>
+            <div class="left2 top-title" data-aos="fade-down" data-aos-duration="1200">宋代</div>
+            <div class="white-line-top2"></div>
+            <div class="left3 top-title" data-aos="fade-down" data-aos-duration="1300">明清至今</div>
+        </div>
+        <!-- 寻根探源 -->
+        <div class="section content-section3">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/历史履印/溯源：历史履印02.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+                        <div class="cutting-label label1 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+
+                        <div class="cutting-label label3 fade-up">
+
+                        </div>
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            唐宋时期，剪纸进入发展高峰期。唐代剪纸与祭祀、节庆深度融合，杜甫诗中“剪纸招吾魂”反映招魂习俗，立春“彩胜”（如金箔华胜、春幡
+                            ）成为宫廷与民间共有的喜庆装饰。日本正仓院藏唐代“人胜”剪纸，以金箔刻字、红绿衬色，工艺精湛。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            唐代
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 寻根探源 -->
+        <div class="section content-section1">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <img src="./image/历史履印/溯源：历史履印03.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+                        <div class="cutting-label label1 fade-up">
+
+                        </div>
+
+
+                    </div>
+
+                    <div class="center-area">
+                        <div class="cutting-label label3 fade-up" style="margin-bottom: 0;">
+
+                        </div>
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            宋代城市经济繁荣，催生专业剪纸艺人。《武林旧事》记载杭州“剪镞花样”者可“随心所欲而成”；剪纸应用扩展至灯彩、印染、陶瓷装饰。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            宋代
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- 寻根探源 -->
+        <div class="section content-section2">
+            <div class="paper-cutting" data-aos="fade-up" data-aos-duration="800">
+                <div class="paper-cutting-bg">
+                    <!-- 背景图将由用户自行引入 -->
+                    <img src="./image/历史履印/溯源：历史履印04.png" />
+                </div>
+                <div class="paper-cutting-content">
+                    <div class="left-area">
+                        <!-- 左侧图片区域 -->
+                        <div class="cutting-sample sample1 fade-up">
+
+                        </div>
+                        <div class="cutting-label label1 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="center-area">
+                        <div class="cutting-artwork artwork1 fade-up">
+
+                        </div>
+
+                        <div class="cutting-label label2 fade-up">
+
+                        </div>
+
+
+                        <div class="cutting-artwork artwork2 fade-up">
+
+                        </div>
+                        <div class="cutting-label label3 fade-up">
+
+                        </div>
+                    </div>
+
+                    <div class="right-area">
+
+                        <div class="text-content text-description fade-up">
+                            明清时期，剪纸地域风格显著分化：北方粗犷（如山西“蛇盘兔” ）、南方纤巧（浙江夹纱灯），吉俗“喜花、寿诞‘寿花’、丧葬‘魂幡’”等品类齐全，吉祥纹样（如“五福捧寿”“连年有余”
+                            ）成为主流。近现代以来，延安剪纸融入革命题材，当代艺人结合现代审美，推动剪纸从民俗载体向独立艺术形式转型。
+                        </div>
+                        <div class="text-content text-title fade-up" id="disc-title">
+                            明清至今
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 参考资料部分 -->
+        <div class="bottom" data-aos="fade" data-aos-duration="1000">
+            <img src="./image/最下面的资料背景.png" />
+        </div>
+    </div>
+
+    <!-- 引入AOS动画库JS -->
+    <script src="../jq.js"></script>
+    <script src="./js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            function formatHeaderTitle() {
+                const titleElement = $('#disc-title');
+                const titleText = titleElement.text();
+
+                if (titleText.length > 1) {
+                    // 清空原内容
+                    titleElement.empty();
+
+                    // 将每个字添加为单独的span
+                    for (let i = 0; i < titleText.length; i++) {
+                        titleElement.append($('<span>').text(titleText[i]));
+                    }
+                }
+            }
+        });
+        // 初始化AOS动画库
+        AOS.init({
+            once: false, // 是否只触发一次动画
+            offset: 120, // 触发动画的偏移量
+            delay: 0, // 延迟时间
+            duration: 800 // 动画持续时间
+        });
+
+        // 滚动时添加动画效果
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-up');
+
+            function checkScroll() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+
+            // 初始检查
+            checkScroll();
+
+            // 滚动时检查
+            window.addEventListener('scroll', checkScroll);
+        });
+    </script>
+</body>
+
+</html>
+<style>
+    /* 媒体查询适配不同分辨率 */
+    @media screen and (max-width: 1680px) {
+
+        /* 标题和主要元素保持较大尺寸 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1450px 880px;
+        }
+
+        /* 次要元素适当缩小 */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 1290px 700px;
+        }
+
+        /* 文本标题保持清晰度 */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 1380px 790px;
+        }
+
+        /* 文本内容保持清晰度 */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1400px 800px;
+        }
+
+        /* 其他元素等比例缩放 */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1440px 850px;
+        }
+
+        /* 标题和主要元素保持较大尺寸 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1450px 880px;
+        }
+
+
+
+        /* 次要元素适当缩小 */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 1290px 700px;
+        }
+
+        /* 文本内容保持清晰度 */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1400px 800px;
+        }
+
+        /* 其他元素等比例缩放 */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1440px 850px;
+        }
+    }
+
+    @media screen and (max-width: 1440px) {
+
+        /* 标题和主要元素 - 约90%缩放但保持清晰 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1305px 792px;
+        }
+
+        /* 次要元素可以更多缩放 - 约85% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 1100px 600px;
+        }
+
+        /* 文本标题保持较高清晰度 - 约92% */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 1288px 736px;
+        }
+
+        /* 文本描述内容 - 约90%但保持较高清晰度 */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1260px 720px;
+        }
+
+        /* 其他元素等比例缩放 - 约90% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1296px 765px;
+        }
+
+
+
+        /* 文本描述内容 - 约90%但保持较高清晰度 */
+        .content-section1 .text-description {
+            background-size: 1260px 720px;
+        }
+
+        /* 标题和主要元素 - 约90%缩放但保持清晰 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1305px 792px;
+        }
+
+        /* 次要元素可以更多缩放 - 约85% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 1100px 600px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约95% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1330px 760px;
+        }
+
+        /* 其他元素等比例缩放 - 约90% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1296px 765px;
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+
+        /* 标题和主要元素 - 约75%缩放 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1088px 660px;
+        }
+
+        /* 次要元素可以更多缩放 - 约70% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 900px 490px;
+        }
+
+        /* 文本标题保持较高清晰度 - 约78% */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 1092px 624px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约80% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1120px 640px;
+        }
+
+        /* 其他元素等比例缩放 - 约75% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1080px 638px;
+        }
+
+        /* 标题和主要元素 - 约75%缩放 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 1088px 660px;
+        }
+
+        /* 次要元素可以更多缩放 - 约70% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 900px 490px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约80% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 1120px 640px;
+        }
+
+        /* 其他元素等比例缩放 - 约75% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 1080px 638px;
+        }
+    }
+
+    @media screen and (max-width: 992px) {
+
+        /* 标题和主要元素 - 约62%缩放但保持清晰 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 899px 546px;
+        }
+
+        /* 次要元素可以更多缩放 - 约55% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 710px 385px;
+        }
+
+        /* 文本标题保持较高清晰度 - 约65% */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 910px 520px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约65% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 910px 520px;
+        }
+
+        /* 其他元素等比例缩放 - 约62% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 893px 527px;
+        }
+
+        /* 标题和主要元素 - 约62%缩放但保持清晰 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 899px 546px;
+        }
+
+        /* 次要元素可以更多缩放 - 约55% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 710px 385px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约65% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 910px 520px;
+        }
+
+        /* 其他元素等比例缩放 - 约62% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 893px 527px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+
+        /* 标题和主要元素 - 约48%缩放但增大重要内容 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 750px 455px;
+        }
+
+        /* 次要元素可以更多缩放 - 约40% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 520px 280px;
+        }
+
+        /* 文本标题保持较高清晰度 - 约52% */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 728px 416px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约50% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 700px 400px;
+        }
+
+        /* 其他元素等比例缩放 - 约48% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 691px 408px;
+        }
+
+        /* 标题和主要元素 - 约48%缩放但增大重要内容 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 750px 455px;
+        }
+
+        /* 次要元素可以更多缩放 - 约40% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 520px 280px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约50% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 700px 400px;
+        }
+
+        /* 其他元素等比例缩放 - 约48% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 691px 408px;
+        }
+    }
+
+    @media screen and (max-width: 576px) {
+
+        /* 标题和主要元素 - 约36%缩放但增大重要内容 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 580px 352px;
+        }
+
+        /* 次要元素可以更多缩放 - 约30% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 390px 210px;
+        }
+
+        /* 文本标题保持较高清晰度 - 约42% */
+        .content-section1 .text-title,
+        .content-section2 .text-title,
+        .content-section3 .text-title {
+            background-size: 588px 336px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约40% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 560px 320px;
+        }
+
+        /* 其他元素等比例缩放 - 约36% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 518px 306px;
+        }
+
+        /* 标题和主要元素 - 约36%缩放但增大重要内容 */
+        .content-section1 .sample1,
+        .content-section3 .sample1 {
+            background-size: 580px 352px;
+        }
+
+        /* 次要元素可以更多缩放 - 约30% */
+        .content-section1 .sample2,
+        .content-section2 .label2,
+        .content-section2 .label3 {
+            background-size: 390px 210px;
+        }
+
+        /* 文本内容保持较高清晰度 - 约40% */
+        .content-section1 .text-description,
+        .content-section2 .text-description,
+        .content-section3 .text-description {
+            background-size: 560px 320px;
+        }
+
+        /* 其他元素等比例缩放 - 约36% */
+        .content-section2 .sample1,
+        .content-section3 .artwork2::before {
+            background-size: 518px 306px;
+        }
+    }
+</style>
